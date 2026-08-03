@@ -1,0 +1,6 @@
+{
+  "name": "APM Version Comparison Portal",
+  "description": "Holding webpage providing direct access and side-by-side feature comparison between Legacy (v1.0) and Improved (v2.0) APM web applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
